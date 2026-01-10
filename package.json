@@ -2,7 +2,7 @@
   "name": "animal-re",
   "version": "1.0.0",
   "dependencies": {
-    "aws-sdk": "2.566.0"
+    "aws-sdk": "2.1693.0"
   },
   "devDependencies": {}
 }
